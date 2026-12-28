@@ -81,7 +81,4 @@ This tutorial provided practical experience with GitHub Actions and automated wo
 
 <img width="1470" height="956" alt="Screenshot 2026-12-29 at 2 03 51 AM" src="https://github.com/user-attachments/assets/cdfd14fb-73aa-4a0e-a48f-7e097656dc7a" />
 
-
-
-
-
+<img width="1470" height="956" alt="Screenshot 2026-12-29 at 2 11 46 AM" src="https://github.com/user-attachments/assets/89a89c37-6417-484b-bba1-45020bca3185" />
