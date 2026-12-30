@@ -1,7 +1,3 @@
-# Tutorial 21: GitHub Actions
-
-**Student Name:** Muhammad Afif Wahdi Bin Mazlan  
-**Matric Number:** 308396
 
 ## Objective
 
